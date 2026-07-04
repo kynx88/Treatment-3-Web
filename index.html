@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sistem Pengajuan Layanan Mahasiswa</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+
+        <div class="container navbar">
+
+            <h2>SILM</h2>
+
+            <nav>
+
+                <ul>
+                    <li><a href="#beranda">Beranda</a></li>
+                    <li><a href="#pengajuan">Pengajuan</a></li>
+                    <li><a href="#riwayat">Riwayat</a></li>
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section id="beranda" class="hero">
+
+        <div class="container">
+
+            <h1>Sistem Pengajuan Layanan Mahasiswa</h1>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FORM ================= -->
+
+    <section id="pengajuan" class="container">
+
+        <div class="card">
+
+            <h2>Form Pengajuan Layanan</h2>
+
+            <form id="formPengajuan">
+
+                <div class="form-group">
+
+                    <label for="nama">Nama Mahasiswa</label>
+
+                    <input
+                        type="text"
+                        id="nama"
+                        placeholder="Masukkan nama mahasiswa">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="nim">NIM</label>
+
+                    <input
+                        type="text"
+                        id="nim"
+                        placeholder="Masukkan NIM">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="layanan">Jenis Layanan</label>
+
+                    <select id="layanan">
+                        <option value="">-- Pilih Layanan --</option>
+                        <option value="Surat Aktif Kuliah">Surat Aktif Kuliah</option>
+                        <option value="Pengajuan Cuti">Pengajuan Cuti</option>
+                        <option value="Transkrip Nilai">Transkrip Nilai</option>
+                        <option value="Legalisir Ijazah">Legalisir Ijazah</option>
+                        <option value="Surat Keterangan Lulus">Surat Keterangan Lulus</option>
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="keterangan">Keterangan</label>
+
+                    <textarea
+                        id="keterangan"
+                        rows="4"
+                        placeholder="Masukkan keterangan"></textarea>
+
+                </div>
+
+                <div class="button-group">
+
+                    <button
+                        type="submit"
+                        id="btnSubmit">
+
+                        Tambah Data
+
+                    </button>
+
+                    <button
+                        type="reset"
+                        class="btn-reset">
+
+                        Reset
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- ================= RIWAYAT ================= -->
+
+    <section id="riwayat" class="container">
+
+        <div class="card">
+
+            <div class="table-header">
+
+                <h2>Riwayat Pengajuan</h2>
+
+                <p>
+
+                    Data yang ditambahkan akan langsung muncul pada tabel di bawah.
+
+                </p>
+
+            </div>
+
+            <div class="table-responsive">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>No</th>
+                            <th>Nama</th>
+                            <th>NIM</th>
+                            <th>Jenis Layanan</th>
+                            <th>Keterangan</th>
+                            <th>Aksi</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="tableBody">
+
+                        <!-- Data ditambahkan menggunakan JavaScript -->
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="container">
+
+            <p>
+
+                © 2026 Sistem Pengajuan Layanan Mahasiswa
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
